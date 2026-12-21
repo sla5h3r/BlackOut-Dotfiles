@@ -1,0 +1,6 @@
+[general]
+bar_width = 3
+bar_spacing = 1
+[color]
+foreground = 'white'
+background = 'default'

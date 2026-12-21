@@ -1,0 +1,7 @@
+* { font-family: "JetBrains Mono"; color: white; }
+window { background: rgba(8,8,8,0.82); border: 1px solid #aaa; }
+#outer-box { padding: 14px; }
+#input { background: #161616; border: 0; box-shadow: none; margin-bottom: 10px; }
+#entry { padding: 6px; }
+#entry:selected { background: white; }
+#text:selected { color: black; }
